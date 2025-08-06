@@ -1,0 +1,13 @@
+[project]
+name = "Gemini-CLI-Guardian"
+version = "0.1.0"
+description = "AI Agent for Auto Gemini cli guardian"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "crewai>=0.28.8",
+    "google-generativeai>=0.8.5",
+    "langchain-community>=0.3.27",
+    "langchain-google-genai>=1.0.3",
+    "python-dotenv>=1.0.0",
+]

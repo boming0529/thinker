@@ -1,0 +1,31 @@
+*.zip
+.DS_Store
+*/.DS_Store
+*/*/.DS_Store
+*.pyc
+*/pyo
+*/__pycache__
+*/*/__pycache__/
+
+.env
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Build artifacts
+*.egg-info/
+build/
+dist/
+
+# IDE / Editor specific
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+
+# Output directory
+output/
